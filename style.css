@@ -1,0 +1,160 @@
+/* 
+  General Body Styling 
+  - Sets font family (Requirement 1)
+  - Sets background colour (Requirement 4)
+*/
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f4f4f4;
+  color: #333; /* Dark gray text for contrast (Requirement 3) */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 
+  Header Styling
+  - Background colour for specific section (Requirement 4)
+  - Text alignment (Requirement 5)
+*/
+header {
+  background-color: #001f3f; /* Navy Blue */
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* 
+  Heading Styling
+  - Modify colour and size (Requirement 2)
+*/
+h1 {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+h2 {
+  color: #001f3f; /* Navy Blue to match header */
+  font-size: 1.8rem;
+  border-bottom: 2px solid #ffdc00; /* Yellow accent line */
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #0074d9;
+}
+
+/* 
+  Paragraph Styling 
+  - Contrast and Spacing (Requirements 3 & 7)
+*/
+p {
+  margin-bottom: 15px;
+}
+
+/* 
+  Emphasis Styling
+  - Style bold and italics (Requirement 6)
+*/
+em {
+  color: #d35400; /* Burnt Orange */
+  font-style: italic;
+  font-weight: bold;
+}
+
+b {
+  color: #27ae60; /* Green */
+}
+
+/* 
+  Navigation Styling 
+  - Margin/Padding adjustments (Requirement 7)
+*/
+nav ul {
+  padding: 0;
+  list-style-type: none;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+/* 
+  Link Styling
+  - Change colour, remove underline (Requirement 8)
+*/
+nav a {
+  color: #ffdc00; /* Yellow */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+/* 
+  Main Container 
+  - Centering content using margins (Requirement 5 & 7)
+*/
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 
+  Aside Styling
+  - Distinct background for specific section (Requirement 4)
+*/
+aside {
+  background-color: #e8f4f8;
+  padding: 15px;
+  border-left: 5px solid #0074d9;
+  margin: 20px 0;
+}
+
+/* 
+  Image Styling 
+*/
+.responsive-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  border: 3px solid #ddd;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* 
+  Footer Styling 
+*/
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: #fff;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ffdc00;
+  margin-left: 10px;
+}
